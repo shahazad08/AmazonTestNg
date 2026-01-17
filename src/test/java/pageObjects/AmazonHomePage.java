@@ -87,6 +87,14 @@ public class AmazonHomePage {
 	@FindBy(xpath="//*[@class='navFooterDescItem']/a")
 	List<WebElement> footersLists;
 	
+	// Test Case 12
+	
+	@FindBy(xpath="//*[contains(@cel_widget_id,\"MAIN-SEARCH_RESULTS\")]")
+	List<WebElement> productItemsList;
+	
+	@FindBy(xpath="//*[@class=\"a-icon a-icon-star-medium a-star-medium-4\"]")
+	WebElement btn_FourRatings;
+	
 	// Action Methods
 	
 	//TC 3
@@ -211,6 +219,74 @@ public class AmazonHomePage {
 		
 		// TODO Auto-generated method stub
 		
+	}
+
+	public void setRatingFourAndUp() throws InterruptedException {
+		// TODO Auto-generated method stub
+		Actions action=new Actions(driver);
+		action.scrollToElement(btn_FourRatings);
+		btn_FourRatings.click();
+		Thread.sleep(1000);
+	}
+
+	public int getProductListCount() {
+		return productItemsList.size();
+		// TODO Auto-generated method stub
+//		return null;
+	}
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.0 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_0;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.1 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_1;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.2 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_2;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.3 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_3;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.4 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_4;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.5 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_5;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.6 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_6;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.7 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_7;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.8 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_8;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"4.9 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_4_9;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"5.0 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_5_0;
+	
+	@FindBy(xpath="//*[@role='listitem']/descendant::a[@aria-label=\"5.1 out of 5 stars, rating details\"]")
+	List<WebElement> ratings_5_1;
+	
+	public int getCountOfAllRating() {
+		System.out.println("Count of 4.0 is"+ratings_4_0.size());
+		System.out.println("Count of 4.1 is"+ratings_4_1.size());
+		System.out.println("Count of 4.2 is"+ratings_4_2.size());
+		System.out.println("Count of 4.3 is"+ratings_4_3.size());
+		System.out.println("Count of 4.4 is"+ratings_4_4.size());
+		System.out.println("Count of 4.5 is"+ratings_4_5.size());
+		System.out.println("Count of 4.6 is"+ratings_4_6.size());
+		System.out.println("Count of 4.7 is"+ratings_4_7.size());
+		System.out.println("Count of 4.8 is"+ratings_4_8.size());
+		System.out.println("Count of 4.9 is"+ratings_4_9.size());
+		System.out.println("Count of 5.0 is"+ratings_5_0.size());
+		System.out.println("Count of 5.1 is"+ratings_5_1.size());
+		return ratings_4_0.size() + ratings_4_1.size() + ratings_4_2.size() + ratings_4_3.size() + ratings_4_4.size()
+		+ ratings_4_5.size() + ratings_4_6.size() + ratings_4_7.size() + ratings_4_8.size() + ratings_4_9.size()
+		+ ratings_4_9.size() + ratings_5_0.size() + ratings_5_1.size();
 	}
 	
 }
