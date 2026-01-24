@@ -95,6 +95,9 @@ public class AmazonHomePage {
 	@FindBy(xpath="//*[@class=\"a-icon a-icon-star-medium a-star-medium-4\"]")
 	WebElement btn_FourRatings;
 	
+	@FindBy(xpath = "//div[contains(@class, 'nav-fill')]//a[contains(@class, 'nav-a')]")
+	List<WebElement> headerList;
+	
 	// Action Methods
 	
 	//TC 3
@@ -287,6 +290,12 @@ public class AmazonHomePage {
 		return ratings_4_0.size() + ratings_4_1.size() + ratings_4_2.size() + ratings_4_3.size() + ratings_4_4.size()
 		+ ratings_4_5.size() + ratings_4_6.size() + ratings_4_7.size() + ratings_4_8.size() + ratings_4_9.size()
 		+ ratings_4_9.size() + ratings_5_0.size() + ratings_5_1.size();
+	}
+
+	public void validateHeaderUrls() {
+		System.out.println("Found " + headerList.size() + " header options:");
+		// TODO Auto-generated method stub
+		
 	}
 	
 }

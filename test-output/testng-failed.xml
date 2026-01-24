@@ -3,14 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="test.TestCase_09">
+      <class name="test.TestCase_13">
         <methods>
-          <include name="tearDown"/>
-          <include name="setup"/>
           <include name="preTest"/>
-          <include name="test09"/>
+          <include name="test13"/>
         </methods>
-      </class> <!-- test.TestCase_09 -->
+      </class> <!-- test.TestCase_13 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

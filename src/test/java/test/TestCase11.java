@@ -27,6 +27,4 @@ public class TestCase11 extends Base{
 	public void test11() throws InterruptedException {
 		home.validateFooterUrls();
 	}
-	
-	
 }
